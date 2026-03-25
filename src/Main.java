@@ -1,13 +1,18 @@
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 void main() {
-    //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-    // to see how IntelliJ IDEA suggests fixing it.
-    IO.println(String.format("Hello and welcome!"));
+//Test class Circle
+    Circle circle = new Circle();
+    System.out.println(circle);
 
-    for (int i = 1; i <= 5; i++) {
-        //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-        // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-        IO.println("i = " + i);
-    }
+    circle = new Circle(3, "brown");
+    System.out.println(circle);
+    System.out.println("-----------------------------");
+
+//Test class Cylinder
+    Cylinder cylinder = new Cylinder();
+    System.out.println(cylinder);
+
+    cylinder = new Cylinder(3, 2, "red");
+    System.out.println(cylinder);
 }
